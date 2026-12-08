@@ -135,7 +135,7 @@ Catch the streams, see the tools in action, and join the community.
 
 - **Twitch:** [twitch.tv/WhoTfSK](https://twitch.tv/WhoTfSK)
 - **Ko-fi:** [Support the project](https://ko-fi.com/R5V72C10HL)
-- **Cash App:** [Cash Ap](https://cash.app/$xdSupremeKai)]
+- **Cash App:** [Cash App](https://cash.app/$xdSupremeKai)]
 
 Come through for gaming, technology, music, and conversations with my community **The Ave**.
 
